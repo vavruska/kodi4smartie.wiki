@@ -14,6 +14,7 @@
 </blockquote>
 <p>3) Copy the kodi4smartie.dll and the kodi4smartie.cfg to the LCD Smartie program plugins folder.<br>
 4) Copy the cpprest120_<em>2_</em>6.dll to the LCD Smartie program folder.<br>
+<br>Kodi4Smartie requires the microsoft vc++2015 x86 runtime. Available [here](https://www.microsoft.com/en-us/download/details.aspx?id=48145)<br>
 <br>
 The DLL provides the following LCD Smartie functions:<br>
 <br>
